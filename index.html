@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NayePankh Foundation - Sowing Seeds of Change</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="NayePankh Foundation is a registered youth-led NGO in India fighting hunger, sponsoring quality education, distributing hygiene kits, and providing hope to underprivileged lives.">
+  <meta name="keywords" content="NayePankh Foundation, NGO, India, Hunger Relief, Education, Menstrual Hygiene, Volunteer, Donate, 80G Tax Exempt">
+  <meta name="author" content="NayePankh Foundation">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Toast Container for Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="logo" aria-label="NayePankh Foundation Home">
+        <svg class="logo-icon" viewBox="0 0 24 24">
+          <path d="M2 22C2 22 6 18 12 18C18 18 22 22 22 22" />
+          <path d="M12 18V2" />
+          <path d="M12 6C14 6 18 8 20 11C22 14 20 18 17 18C14 18 12 15 12 15C12 15 10 18 7 18C4 18 2 14 4 11C6 8 10 6 12 6Z" />
+        </svg>
+        <span class="logo-text">Naye<span>Pankh</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#focus-areas" class="nav-link">Our Initiatives</a></li>
+          <li><a href="#impact" class="nav-link">Our Impact</a></li>
+          <li><a href="#get-involved" class="nav-link">Get Involved</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Switch -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark / Light Mode" title="Toggle Theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Header CTA Button -->
+        <a href="#get-involved" class="btn btn-primary" style="padding: 0.55rem 1.25rem; font-size: 0.9rem;">Donate</a>
+
+        <!-- Hamburger Menu for Mobile -->
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- 1. Hero Section -->
+    <section class="section hero">
+      <div class="hero-bg-wing"></div>
+      <div class="container hero-grid">
+        
+        <div class="hero-content reveal">
+          <div class="hero-badge">Registered NGO under 80G & 12A</div>
+          <h1 class="hero-title">Giving <span>Wings</span> of Support to Lives</h1>
+          <p class="hero-description">
+            NayePankh Foundation is a youth-led social organization based in India. We strive to provide basic necessities, quality education, and healthcare support to underprivileged children, women, and stray animals.
+          </p>
+          <div class="hero-btns">
+            <a href="#get-involved" class="btn btn-primary">Donate Now</a>
+            <a href="#get-involved" class="btn btn-secondary" onclick="document.querySelector('[data-tab=volunteer-tab]').click();">Become a Volunteer</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="transition-delay: 0.15s;">
+          <div class="hero-img-wrapper">
+            <img src="assets/hero_banner.png" alt="NayePankh volunteers and kids illustration" width="500" height="420">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. About Us Section -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        
+        <div class="reveal">
+          <span class="section-subtitle">Who We Are</span>
+          <h2 class="about-title">Providing Support to Underprivileged Communities</h2>
+          <p class="about-text" style="margin-bottom: 1rem;">
+            NayePankh (which translates to "New Wings") was formed during the height of the COVID-19 pandemic by a passionate group of students and young professionals. Witnessing the struggles of local communities, we gathered to distribute relief packages.
+          </p>
+          <p class="about-text">
+            Today, NayePankh has grown into a structured youth-led foundation operating multiple campaigns across cities. We focus on addressing critical daily problems with straightforward, ground-level actions that restore dignity to lives.
+          </p>
+          
+          <div class="about-credentials">
+            <div class="about-credentials-icon">🛡️</div>
+            <div class="about-credentials-text">
+              <h5>Tax Exemption Benefits</h5>
+              <p>Your contributions qualify for tax deductions under section 80G and 12A of the Income Tax Act.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay: 0.15s;">
+          <div class="about-highlights">
+            
+            <div class="about-highlight-card">
+              <h4>100% Volunteer Run</h4>
+              <p>Our youth network coordinates on-ground distribution directly without administrative bloat.</p>
+            </div>
+
+            <div class="about-highlight-card">
+              <h4>Transparent Funding</h4>
+              <p>Every single contribution is tracked and utilized for purchasing kits, meals, and relief materials.</p>
+            </div>
+
+            <div class="about-highlight-card">
+              <h4>Grassroots Focus</h4>
+              <p>We work directly in low-income settlements and public schools to identify people needing care.</p>
+            </div>
+
+            <div class="about-highlight-card">
+              <h4>Animal Welfare</h4>
+              <p>We extend our operations to street animals, organizing regular feeding and clinical support drives.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. Focus Areas / Core Initiatives -->
+    <section id="focus-areas" class="section">
+      <div class="container">
+        
+        <div class="section-title-wrap reveal">
+          <span class="section-subtitle">What We Do</span>
+          <h2 class="section-title">Our Focus Initiatives</h2>
+          <p class="section-desc">We channel resources into simple, high-impact categories that address immediate and long-term needs.</p>
+        </div>
+
+        <div class="focus-grid">
+          
+          <!-- Hunger Relief -->
+          <div class="focus-card reveal">
+            <div class="focus-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Hunger Relief</h3>
+            <p class="focus-card-desc">
+              We distribute freshly cooked, nutritious meals to daily wage earners and families in extreme need, while also conducting regular feeding drives for stray animals in cities.
+            </p>
+          </div>
+
+          <!-- Quality Education -->
+          <div class="focus-card reveal" style="transition-delay: 0.1s;">
+            <div class="focus-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Quality Education</h3>
+            <p class="focus-card-desc">
+              To keep children in schools, we sponsor essential kits containing uniforms, sturdy shoes, schoolbags, and stationery. We also run evening classes focused on foundational learning.
+            </p>
+          </div>
+
+          <!-- Health & Hygiene -->
+          <div class="focus-card reveal" style="transition-delay: 0.2s;">
+            <div class="focus-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 12h8M12 8v8"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Health & Hygiene</h3>
+            <p class="focus-card-desc">
+              We conduct menstrual health workshops for girls in low-income schools, distributing free sanitary pads to raise awareness and break long-standing biological taboos.
+            </p>
+          </div>
+
+          <!-- Essential Clothing -->
+          <div class="focus-card reveal" style="transition-delay: 0.3s;">
+            <div class="focus-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.38 3.46L16 22l-4-4-3 3-1.5-1.5 3-3-4-4 18.5-4.38z"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Clothing Drives</h3>
+            <p class="focus-card-desc">
+              During seasonal shifts, we organize collection and distribution campaigns to deliver warm sweaters, blankets, and dry clothes to families residing in open shelters.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Impact Statistics -->
+    <section id="impact" class="section impact">
+      <div class="container">
+        
+        <div class="impact-panel reveal">
+          <div class="impact-bg-shape"></div>
+          
+          <div class="impact-panel-grid">
+            
+            <div class="impact-stat">
+              <span class="impact-number"><span class="stat-count" data-target="50000">0</span>+</span>
+              <span class="impact-label">Meals Shared</span>
+              <span class="impact-description">Distributed to families and animals</span>
+            </div>
+
+            <div class="impact-stat">
+              <span class="impact-number"><span class="stat-count" data-target="10000">0</span>+</span>
+              <span class="impact-label">Kids Sponsoring</span>
+              <span class="impact-description">Provided uniforms, bags, & supplies</span>
+            </div>
+
+            <div class="impact-stat">
+              <span class="impact-number"><span class="stat-count" data-target="5000">0</span>+</span>
+              <span class="impact-label">Sanitary Pads</span>
+              <span class="impact-description">Distributed in schools & slums</span>
+            </div>
+
+            <div class="impact-stat">
+              <span class="impact-number"><span class="stat-count" data-target="100">0</span>+</span>
+              <span class="impact-label">Active Youth</span>
+              <span class="impact-description">Volunteers managing on-field campaigns</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. Get Involved Hub (Tabs and Calculator) -->
+    <section id="get-involved" class="section">
+      <div class="container">
+        
+        <div class="section-title-wrap reveal">
+          <span class="section-subtitle">Support Our Work</span>
+          <h2 class="section-title">Join Our Community</h2>
+          <p class="section-desc">You can contribute by donating to fund materials or volunteering your time on the ground.</p>
+        </div>
+
+        <div class="get-involved-card reveal">
+          
+          <!-- Tab Navigation -->
+          <div class="tab-nav" role="tablist">
+            <button class="tab-btn active" id="donate-tab" data-tab="donate-panel" role="tab" aria-selected="true" aria-controls="donate-panel">
+              <span class="tab-icon">💳</span> Make a Donation
+            </button>
+            <button class="tab-btn" id="volunteer-tab" data-tab="volunteer-panel" role="tab" aria-selected="false" aria-controls="volunteer-panel">
+              <span class="tab-icon">🤝</span> Join as Volunteer
+            </button>
+          </div>
+
+          <!-- Tab Content 1: Donation Hub -->
+          <div class="tab-content active" id="donate-panel" role="tabpanel" aria-labelledby="donate-tab">
+            <div class="donation-grid">
+              
+              <!-- Left side: Interactive Calculator -->
+              <div class="donation-calc">
+                <h3 class="calc-title">Calculate Your Impact</h3>
+                <p class="about-text" style="font-size: 0.95rem;">
+                  Move the slider to see how your contribution converts directly into resources for on-ground camps.
+                </p>
+
+                <div class="slider-container">
+                  <div class="slider-header">
+                    <span class="slider-label">Donation Amount:</span>
+                    <span class="slider-val" id="donation-value">₹2,500</span>
+                  </div>
+                  <input type="range" class="range-slider" id="donation-range" min="500" max="15000" step="250" value="2500" aria-label="Donation amount in Rupees">
+                </div>
+
+                <!-- Presets Grid -->
+                <div class="presets-container">
+                  <div class="presets-grid">
+                    <button type="button" class="preset-btn" data-value="1000">₹1,000</button>
+                    <button type="button" class="preset-btn active" data-value="2500">₹2,500</button>
+                    <button type="button" class="preset-btn" data-value="5000">₹5,000</button>
+                    <button type="button" class="preset-btn" data-value="10000">₹10,000</button>
+                  </div>
+                </div>
+
+                <!-- Dynamic Output Box -->
+                <div class="calc-impact-box">
+                  <span class="calc-impact-icon">🌟</span>
+                  <div class="calc-impact-text">
+                    <h5>This contribution will sponsor:</h5>
+                    <p style="margin-top: 0.25rem;">
+                      🍲 <strong id="impact-meals-count">0</strong> Hot Meals &nbsp;|&nbsp; 
+                      📚 <strong id="impact-kits-count">0</strong> School Kits &nbsp;|&nbsp; 
+                      🌸 <strong id="impact-pads-count">0</strong> Hygiene Packs
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right side: Quick Form -->
+              <form class="form-wrap" id="donation-form">
+                <div class="form-group">
+                  <label for="donor-name">Full Name *</label>
+                  <input type="text" id="donor-name" class="form-input" placeholder="Your Name" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="donor-email">Email Address *</label>
+                  <input type="email" id="donor-email" class="form-input" placeholder="yourname@email.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="donor-pan">PAN Number (For tax exemption receipt)</label>
+                  <input type="text" id="donor-pan" class="form-input" placeholder="ABCDE1234F" style="text-transform: uppercase;">
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Proceed with Donation</button>
+              </form>
+
+            </div>
+          </div>
+
+          <!-- Tab Content 2: Volunteer registration -->
+          <div class="tab-content" id="volunteer-panel" role="tabpanel" aria-labelledby="volunteer-tab">
+            <div class="volunteer-form">
+              <h3 style="font-size: 1.5rem; text-align: center; margin-bottom: 0.5rem;">Become a Volunteer</h3>
+              <p class="about-text" style="text-align: center; margin-bottom: 2rem; font-size: 0.95rem;">
+                Support our on-ground distribution camps or work with our digital media team. Let's make an impact together.
+              </p>
+
+              <form class="form-wrap" id="volunteer-form">
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="vol-name">Full Name *</label>
+                    <input type="text" id="vol-name" class="form-input" placeholder="Your Name" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="vol-email">Email Address *</label>
+                    <input type="email" id="vol-email" class="form-input" placeholder="name@email.com" required>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="vol-phone">Contact Number *</label>
+                    <input type="tel" id="vol-phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="vol-interest">Interest Area *</label>
+                    <select id="vol-interest" class="form-input select-input" required>
+                      <option value="">-- Select Preference --</option>
+                      <option value="education">Educational Mentorship drives</option>
+                      <option value="food">Food distribution camps</option>
+                      <option value="hygiene">Menstrual hygiene workshops</option>
+                      <option value="creative">Content Writing & Graphics</option>
+                      <option value="outreach">On-field Event Coordination</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="vol-message">Tell us briefly about yourself</label>
+                  <textarea id="vol-message" class="form-input" rows="3" placeholder="Why would you like to join NayePankh?"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="margin: 0.5rem auto 0 auto; display: block; width: 100%; max-width: 250px;">Submit Details</button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. FAQs Accordion -->
+    <section id="faq" class="section faq">
+      <div class="container">
+        
+        <div class="section-title-wrap reveal">
+          <span class="section-subtitle">Common Queries</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Everything you need to know about our foundation, volunteering, and tax receipt credentials.</p>
+        </div>
+
+        <div class="faq-list">
+          
+          <div class="faq-item reveal">
+            <button class="faq-header" aria-expanded="false">
+              Is my contribution to NayePankh Foundation tax-deductible?
+              <svg class="faq-icon-svg" viewBox="0 0 24 24">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-body">
+                Yes! NayePankh Foundation is a registered NGO under section 80G and 12A of the Income Tax Act. Indian tax payers will receive a tax exemption receipt via email once their contribution transaction completes successfully.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 0.05s;">
+            <button class="faq-header" aria-expanded="false">
+              How are the foundation's funds distributed?
+              <svg class="faq-icon-svg" viewBox="0 0 24 24">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-body">
+                We maintain full transparency. All collections are pooled together to procure distribution inventory: purchasing grains, cooking operations, stitching/buying school uniforms, school bags, shoes, and hygiene packs directly from wholesale providers to maximize impact.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 0.1s;">
+            <button class="faq-header" aria-expanded="false">
+              Who runs the drives and operations?
+              <svg class="faq-icon-svg" viewBox="0 0 24 24">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-body">
+                NayePankh is a proud youth-led organization. Our network is composed of college students and young professionals who volunteer their weekends to set up and manage distribution camps in local low-income sectors.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 0.15s;">
+            <button class="faq-header" aria-expanded="false">
+              Can I volunteer remotely?
+              <svg class="faq-icon-svg" viewBox="0 0 24 24">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-body">
+                Yes! We have several virtual roles including graphics design, research, newsletter writing, and managing social media campaigns. You can select your interest fields in our volunteer registration form above.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="#" class="logo" style="margin-bottom: 0.25rem;">
+          <svg class="logo-icon" viewBox="0 0 24 24">
+            <path d="M2 22C2 22 6 18 12 18C18 18 22 22 22 22" />
+            <path d="M12 18V2" />
+            <path d="M12 6C14 6 18 8 20 11C22 14 20 18 17 18C14 18 12 15 12 15C12 15 10 18 7 18C4 18 2 14 4 11C6 8 10 6 12 6Z" />
+          </svg>
+          <span class="logo-text">Naye<span>Pankh</span></span>
+        </a>
+        <p class="footer-desc">
+          A youth-led, registered non-profit organization dedicated to combating poverty, facilitating quality education, improving basic hygiene, and providing shelter care.
+        </p>
+      </div>
+
+      <!-- Links column -->
+      <div>
+        <h4 class="footer-links-title">Quick Links</h4>
+        <ul class="footer-links" style="margin-top: 1rem;">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#focus-areas">Focus Initiatives</a></li>
+          <li><a href="#impact">Our Impact</a></li>
+          <li><a href="#get-involved">Get Involved</a></li>
+          <li><a href="#faq">Frequently Asked Questions</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact column -->
+      <div class="footer-contact">
+        <h4 class="footer-links-title">Get in Touch</h4>
+        
+        <div class="footer-contact-item" style="margin-top: 1rem;">
+          <span class="footer-contact-icon" aria-hidden="true">📍</span>
+          <span>Kanpur / Lucknow, Uttar Pradesh, India</span>
+        </div>
+
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon" aria-hidden="true">📞</span>
+          <a href="tel:+918318500748" aria-label="Call +91 83185 00748">+91-8318500748</a>
+        </div>
+
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon" aria-hidden="true">✉️</span>
+          <a href="mailto:contact@nayepankh.com" aria-label="Email contact@nayepankh.com">contact@nayepankh.com</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom copyright and certifications info -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NayePankh Foundation. All rights reserved.</p>
+      <div class="footer-legal-notice">
+        <p>Registered NGO | Section 80G & 12A Certified</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="app.js"></script>
+</body>
+</html>
